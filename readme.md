@@ -3,4 +3,6 @@
 - ex1-2.html 인라인 요소
 - ex1-3.html 블록 레벨 요소와 인라인 요소
 - ex1-4.html 제목 요소
-- ex1-5.html 단락 요소
+- ex1-5.html 단락 요소 
+
+- ex1-6.html 단락 요소
