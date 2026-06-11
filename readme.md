@@ -9,3 +9,4 @@
 - ex1-7.html 연락처 정보
 - ex1-8.html 링크
 - ex1-9.html 링크 _blank
+- ex1-10.html 이미지
