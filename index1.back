@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            float: left;
+            width: 297px;
+            height: 100vh;
+            border-right: 3px solid gray;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        section {
+            float: left;
+            width: calc(100% - 300px);
+            height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            height: 40%;
+            border-bottom: 3px solid gray;
+        }
+
+        object {
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+        }
+
+        .desc.container {
+            height: 18.5%;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a class="link" href="html/ex1-1.html" target="obj">ex1-1.html - 블랙 레벨 요소</a>
+            </li>
+            <li><a class="link" href="html/ex1-2.html" target="obj">ex1-2.html - 인라인 요소</a> </li>
+            <li><a class="link" href="html/ex1-3.html" target="obj">ex1-3.html - 블록 레벨 요소와 인라인
+                    요소</a> </li>
+            <li><a class="link" href="html/ex1-4.html" target="obj">ex1-4.html - 제목 요소</a> </li>
+            <li><a class="link" href="html/ex1-5.html" target="obj">ex1-5.html - 단락 요소 </a> </li>
+            <li><a class="link" href="html/ex1-6.html" target="obj">ex1-6.html - 단락 요소</a> </li>
+            <li><a class="link" href="html/ex1-7.html" target="obj">ex1-7.html - 연락처 정보</a> </li>
+            <li><a class="link" href="html/ex1-8.html" target="obj">ex1-8.html - 링크</a> </li>
+            <li><a class="link" href="html/ex1-9.html" target="obj">ex1-9.html - 링크 _blank</a>
+            </li>
+            <li><a class="link" href="html/ex1-10.html" target="obj">ex1-10.html - 이미지</a></li>
+            <li><a class="link" href="html/ex1-11.html" target="obj">ex1-11.html - 이미지 ALT</a>
+            </li>
+            <li><a class="link" href="html/ex1-12.html" target="obj">ex1-12.html - 이미지 맵</a></li>
+            <li><a class="link" href="html/ex1-13.html" target="obj">ex1-13.html - 텍스트 요소</a></li>
+            <li><a class="link" href="html/ex1-14.html" target="obj">ex1-14.html - 텍스트 요소
+                    style</a></li>
+            <li><a class="link" href="html/ex1-15.html" target="obj">ex1-15.html - 순서 목록</a></li>
+            <li><a class="link" href="html/ex1-16.html" target="obj">ex1-16.html - 비순서 목록</a></li>
+            <li><a class="link" href="html/ex1-17_1.html" target="obj">ex1-17_1.html - 메뉴</a></li>
+            <li><a class="link" href="html/ex1-17_2.html" target="obj">ex1-17_2.html - 2단 메뉴</a>
+            </li>
+            <li><a class="link" href="html/ex1-18.html" target="obj">ex1-18.html - 설명 목록</a></li>
+            <li><a class="link" href="html/ex1-19.html" target="obj">ex1-19.html - 표1</a></li>
+            <li><a class="link" href="html/ex1-20.html" target="obj">ex1-20.html - 표2</a></li>
+            <li><a class="link" href="html/ex1-21.html" target="obj">ex1-21.html - 표3 -
+                    colgroup</a></li>
+            <li><a class="link" href="html/ex1-22.html" target="obj">ex1-22.html - 셀 합치기</a></li>
+            <li><a class="link" href="html/ex1-23.html" target="obj">ex1-23.html - caption태그와
+                    scope 속성</a>
+            </li>
+        </ul>
+    </header>
+    <section>
+        <div class="object container">
+            <object data="html/ex1-1.html" name="obj" id="obj">
+            </object>
+        </div>
+        <div class="code container">
+            <object data="txt/ex1-1.txt" id="code">
+            </object>
+        </div>
+        <div class="desc container">
+            <object data="desc/ex1-1.txt" id="desc">
+            </object>
+        </div>
+    </section>
+    <script>
+        const linkElements = document.getElementsByClassName("link");
+        console.log(linkElements)
+        for (let i = 0; i < linkElements.length; i++) {
+            linkElements[i].addEventListener('click', function (e) {
+                let targetHref = e.target.href;
+                console.log(targetHref);
+                let txtHref = targetHref;
+                txtHref = txtHref.replace(".html", ".txt");
+                txtHref = txtHref.replace("html", "txt");
+                console.log(txtHref);
+                let code = document.getElementById('code');
+                let desc = document.getElementById('desc');
+                code.data = txtHref;
+                let descHref = txtHref.replace("txt", "desc");
+                descHref = descHref.replace(".desc", "txt");
+                desc.data = descHref;
+                console.log(descHref);
+
+            })
+        }
+    </script>
+</body>
+
+</html>

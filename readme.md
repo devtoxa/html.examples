@@ -1,4 +1,3 @@
-#### ex1 
 - ex1-1.html 블랙 레벨 요소
 - ex1-2.html 인라인 요소
 - ex1-3.html 블록 레벨 요소와 인라인 요소
@@ -23,5 +22,4 @@
 - ex1-21.html 표3 - colgroup
 - ex1-22.html 셀 합치기
 - ex1-23.html caption태그와 scope 속성
-- ex1-24.html  
-- ex1-25.html  
+- ex1-24.html 폼
