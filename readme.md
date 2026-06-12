@@ -23,3 +23,9 @@
 - ex1-18.html 설명 목록
 - ex1-19.html 표1
 - ex1-20.html 표2
+  
+- ex1-21.html 표3 - colgroup
+- ex1-22.html 셀 합치기
+- ex1-23.html caption태그와 scope 속성
+- ex1-24.html  
+- ex1-25.html  
