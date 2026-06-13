@@ -24,3 +24,8 @@
 - ex1-23.html caption태그와 scope 속성
 - ex1-24.html 폼
 - ex1-25.html 폼
+- ex1-26.html 폼
+- ex1-27.html 폼
+- ex1-28.html 사용자 입력 속성
+- ex1-29.html 사용자 입력 속성
+- ex1-30.html 사용자 입력 속성
