@@ -22,3 +22,5 @@
 - ex1-21.html 표3 - colgroup
 - ex1-22.html 셀 합치기
 - ex1-23.html caption태그와 scope 속성
+- ex1-24.html 폼
+- ex1-25.html 폼
