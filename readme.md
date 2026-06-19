@@ -34,3 +34,5 @@
 - ex1-33.html 사용자 입력 속성 disabled, readonly
 - ex1-34.html 그룹 요소
 - ex1-35.html 그룹 요소
+- ex1-36.html 그룹 요소
+- ex1-37.html 구조 요소
