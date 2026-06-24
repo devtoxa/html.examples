@@ -43,10 +43,20 @@
             text-decoration: none;
             border-bottom: 1px solid #eee;
             font-size: 14px;
+            transition: all 0.2s; /* 부드러운 전환 효과 추가 */
         }
 
         li a:hover {
             background-color: #e9e9e9;
+        }
+
+        /* 🌟 [추가] 아까 사용한 동일한 테마의 메뉴 활성화(Active) 스타일 */
+        li a.active {
+            background-color: #e2e8f0;       /* 연한 블루 그레이 배경 */
+            color: #1e40af;                  /* 짙은 파란색 글씨 */
+            font-weight: bold;               /* 굵은 글씨 */
+            border-left: 4px solid #3b82f6;  /* 왼쪽에 파란색 강조 선 */
+            padding-left: 11px;              /* 선 두께(4px)만큼 패딩을 줄여 글자 정렬 유지 */
         }
 
         section {
@@ -211,7 +221,6 @@
             <li><a class="link" href="html/ex1-38.html" target="obj">ex1-38.html - 오디오</a></li>
             <li><a class="link" href="html/ex1-39.html" target="obj">ex1-39.html - 비디오</a></li>
             <li><a class="link" href="html/ex1-40.html" target="obj">ex1-40.html - iframe</a></li>
-
         </ul>
     </header>
 
@@ -236,7 +245,7 @@
     </section>
 
     <script>
-        /* 1. 콘텐츠 전환 로직 */
+        /* 1. 콘텐츠 전환 및 Active 스타일 추가 로직 */
         const codeObject = document.getElementById('code');
         const descObject = document.getElementById('desc');
         const linkElements = document.querySelectorAll(".link");
@@ -251,12 +260,21 @@
                 codeObject.data = `txt/${fileName}.txt`;
                 descObject.data = `desc/${fileName}.txt`;
 
+                // 🌟 [추가] 클릭 시 기존에 활성화된 active를 지우고 누른 메뉴에 새로 부여
+                linkElements.forEach(el => el.classList.remove('active'));
+                this.classList.add('active');
+
                 // 모바일 편의 기능: 메뉴 클릭 시 본문 영역으로 자동 스크롤 이동
                 if (window.innerWidth <= 768) {
                     document.getElementById('mainSection').scrollIntoView({ behavior: 'smooth' });
                 }
             });
         });
+
+        // 🌟 [추가] 처음 페이지 로드될 때 첫 번째 메뉴(ex1-1.html)가 자동으로 활성화되어 있도록 설정
+        if(linkElements.length > 0) {
+            linkElements[0].classList.add('active');
+        }
 
         /* 2. 영역 크기 조절 (Resizer) 로직 */
         const sidebar = document.getElementById('sidebar');
@@ -317,7 +335,7 @@
         }
 
         makeResizableV(resizerY1, boxObj);
-        makeResizableV(resizerY2, boxCode);
+        makeResizableV(makeResizableV(resizerY2, boxCode));
     </script>
 </body>
 
